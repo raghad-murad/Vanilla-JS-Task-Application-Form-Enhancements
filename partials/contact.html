@@ -1,0 +1,233 @@
+<!-- Container for all the components -->
+<section class="container padding-inline-val">
+
+    <!-- Main Section -> simple intro or overview -->
+    <section class="main-section">
+        <h1>Contact us</h1>
+        <p>Need an experienced and skilled hand with custom IT projects?<br>Fill out the form to get a free
+            consultation.</p>
+    </section>
+
+    <!-- Form Section -->
+    <section class="form-section">
+        <form id="contactUsForm" action="/submit" method="POST" novalidate>
+
+            <!-- First Section of The Form - Inputs Section -->
+            <div class="form-section-inputs">
+
+                <div class="form-group" id="companyInput">
+                    <input class="input-style" type="text" placeholder="Your company name" id="company" name="company"
+                        aria-label="Company name">
+                    <span class="error-message" hidden></span>
+                </div>
+
+                <div class="form-group" id="businessNatureInput">
+                    <input class="input-style" type="text" placeholder="Nature of Business" id="businessNature"
+                        name="businessNature" aria-label="Nature of business">
+                    <span class="error-message" hidden></span>
+                </div>
+
+                <div class="form-group" id="row-form-group">
+                    <div class="address-div" id="addressInput">
+                        <input class="input-style" type="text" placeholder="Address" id="address" name="address"
+                            aria-label="Company address">
+                        <span class="error-message" hidden></span>
+                    </div>
+                    <div class="postcode-div" id="postcodeInput">
+                        <input class="input-style" type="text" placeholder="Postcode" id="postcode" name="postcode"
+                            aria-label="Postcode">
+                        <span class="error-message" hidden></span>
+                    </div>
+                </div>
+
+                <div class="form-group" id="contactNameInput">
+                    <input class="input-style" type="text" placeholder="Contact Name" id="contactName"
+                        name="contactName" aria-label="Contact person's name">
+                    <span class="error-message" hidden></span>
+                </div>
+
+                <div class="form-group" id="phoneInput">
+                    <input class="input-style" type="tel" placeholder="Contact Phone" id="phone" name="phone"
+                        aria-label="Phone number">
+                    <span class="error-message" hidden></span>
+                </div>
+
+                <div class="form-group" id="emailInput">
+                    <input class="input-style" type="email" placeholder="email@gmail" id="email" name="email"
+                        aria-label="Email address">
+                    <span class="error-message" hidden></span>
+                </div>
+
+                <div class="form-group" id="linkedinInput">
+                    <input class="input-style" type="url" placeholder="LinkedIn" id="linkedin" name="linkedin"
+                        aria-label="LinkedIn profile URL">
+                    <span class="error-message" hidden></span>
+                </div>
+
+                <div class="form-group" id="ideaInput">
+                    <input class="input-style" placeholder="Let’s talk about your idea" id="idea" name="idea"
+                        aria-label="Project idea or description"></input>
+                    <span class="error-message" hidden></span>
+                </div>
+
+            </div>
+
+            <!-- Second Section of The Form - Upload File Section -->
+            <div class="form-section-upload-files">
+                <div class="upload">
+                    <input class="input-style" type="file" id="file" name="file" multiple>
+                    <label for="file" class="upload-label">
+                        <img src="assets/upload-svgrepo-com.svg" alt="upload icon">
+                        <p>Upload Additional File</p>
+                    </label>
+                </div>
+                <div class="upload-file-notes">
+                    <p class="file-note">Attach file. File size of your documents should not exceed 10MB</p>
+                    <div class="summary" id="fileSummary"></div>
+                    <span class="error-message" id="fileError"></span>
+                </div>
+            </div>
+
+            <!-- Third Section of The Form - Terms Sections -->
+            <div class="form-modal">
+                <button type="button">Read our terms</button>
+            </div>
+
+            <!-- Dummy Terms Modal -->
+            <div id="termsModal" class="modal">
+                <div class="modal-content">
+                    <div class="modal-scroll">
+                        <h2>Terms and Conditions</h2>
+                        <p>
+                            1. <strong>Acceptance of Terms</strong>
+                            <br>
+                            By accessing this website, you agree to be bound by these Terms and Conditions.
+                        </p>
+                        <p>
+                            2. <strong>Use License</strong>
+                            <br>
+                            Permission is granted to temporarily download materials for personal, non-commercial
+                            transitory viewing only.
+                        </p>
+                        <p>
+                            3. <strong>Disclaimer</strong>
+                            <br>
+                            The materials are provided "as is". The company makes no warranties, expressed or implied.
+                        </p>
+                        <p>
+                            4. <strong>Limitations</strong>
+                            <br>
+                            In no event shall the company be liable for any damages arising out of the use or inability
+                            to use the materials.
+                        </p>
+                        <p>
+                            5. <strong>Accuracy of Materials</strong>
+                            <br>
+                            The materials appearing on the website could include technical, typographical, or
+                            photographic errors.
+                        </p>
+                        <p>
+                            6. <strong>Modifications</strong><br>The company may revise these terms at any time without
+                            notice.
+                        </p>
+                        <p>
+                            7. <strong>Governing Law</strong>
+                            <br>
+                            These terms and conditions are governed by and construed in accordance with the laws of the
+                            State.
+                        </p>
+                        <p>
+                            8. <strong>User Conduct</strong>
+                            <br>
+                            You agree not to use the service for any unlawful purpose or in any way that might harm the
+                            company.
+                        </p>
+                        <p>
+                            9. <strong>Termination</strong>
+                            <br>
+                            Access may be terminated at any time without notice for violations of these terms.
+                        </p>
+                        <p>
+                            10. <strong>Entire Agreement</strong>
+                            <br>
+                            These terms constitute the entire agreement between you and the company.
+                        </p>
+                        <p><em>By continuing to use this service, you acknowledge that you have read and agree to these
+                                terms.</em></p>
+                    </div>
+                    <div class="modal-footer">
+                        <div class="accept">
+                            <input type="checkbox" id="acceptTermsCheckbox">
+                            <label for="acceptTermsCheckbox">I accept the terms</label>
+                        </div>
+                        <button type="button" id="closeTermsBtn">Close</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fourth Section of The Form - Submit Sections -->
+            <div class="form-submit">
+                <button type="submit">SUBMIT</button>
+                <!-- Fourth Section of The Form - Check Section -->
+                <div class="form-check">
+                    <input class="input-style" type="checkbox" id="nda" name="nda">
+                    <label for="nda">I want to protect my data by signing an NDA</label>
+                </div>
+            </div>
+        </form>
+
+    </section>
+
+    <section class="side-section">
+
+        <!-- Offices Section -->
+        <section class="offices-section">
+            <h2>Offices</h2>
+            <div class="offices-info">
+                <div class="office-card">
+                    <p>United States<br>United States 500 5th Avenue Suite 400, NY 10110</p>
+                </div>
+                <div class="office-card">
+                    <p>United Kingdom<br>High St, Bromley BR1 1DN</p>
+                </div>
+                <div class="office-card">
+                    <p>France<br>80 avenue des Terroirs de France, Paris</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- For Quick Inquiries Section -->
+        <section class="quick-inquiries-section">
+            <h2>For Quick Inquiries</h2>
+            <div class="quick-inquiries-info">
+                <div class="quick-inquiries-card">
+                    <img src="assets/flag-for-flag-united-kingdom-svgrepo-com.png" alt="United Kingdom Flag"
+                        loading="lazy">
+                    <p>+44 7777777777</p>
+                </div>
+                <div class="quick-inquiries-card">
+                    <img src="assets/flag-us-svgrepo-com.png" alt="USA Flag" loading="lazy">
+                    <p>+1 3333333330</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Subscrine for Email Section -->
+        <section class="subscrine-for-email-section">
+            <h2>Would you like to join our newsletter?</h2>
+            <div class="subscrine-for-email-card">
+                <form class="email-group" id="subscrineForm" action="/submit" method="POST" novalidate>
+                    <div id="subscrineInput">
+                        <input class="input-style" type="email" placeholder="Email" id="subscrineEmail"
+                            name="subscrineEmail" aria-label="Email address for subscrine">
+                        <span class="error-message" hidden>Please, enter valid email address</span>
+                    </div>
+                    <button type="submit">
+                        <img src="assets/check-mark-svgrepo-com.svg" alt="Check Mark">
+                    </button>
+                </form>
+            </div>
+        </section>
+    </section>
+
+</section>

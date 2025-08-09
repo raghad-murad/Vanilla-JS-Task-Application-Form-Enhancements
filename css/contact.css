@@ -1,0 +1,715 @@
+/* Generic container for pages */
+.container {
+    display: grid;
+    padding-block: 80px;
+    grid-template-rows: 146px 1140px;
+    grid-template-columns: 4fr 3fr;
+    column-gap: 14.9%;
+    row-gap: 80px;
+    width: 100%;
+}
+
+/* First Section in the container -> Main Section*/
+.main-section {
+    height: fit-content;
+    grid-row: 1 / 2;
+    grid-column: 1 / span 2;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-around;
+    padding-left: 1px;
+    gap: 24px;
+}
+
+.main-section h1 {
+    height: 70px;
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 160%;
+    letter-spacing: 0.2px;
+    color: rgba(56, 60, 62, 1);
+}
+
+.main-section p {
+    height: fit-content;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 160%;
+    letter-spacing: 0.3px;
+    color: rgba(115, 123, 125, 1);
+}
+
+/* Second section in the container -> Form Section */
+.form-section {
+    grid-row: 2;
+    grid-column: 1 / 2;
+    padding-block: 10px;
+}
+
+form {
+    width: 100%;
+    height: 1076px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+/* First Section in The Form - Inputs Sections */
+.form-section-inputs {
+    width: 100%;
+    height: 762px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+    margin-bottom: 24px;
+} 
+
+.form-group {
+    width: 100%;
+    height: 90px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding-block: 12px;
+}
+
+#row-form-group {
+    width: 100%;
+    height: 90px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+#row-form-group .address-div {
+    width: 63%;
+    height: 38px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+#row-form-group .postcode-div {
+    width: 33%;
+    height: 38px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.input-style {
+    width: 100%;
+    height: 38px;
+    border: none;
+    border-bottom: 2px solid rgba(115, 123, 125, 1);
+    padding: 12px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 160%;
+    letter-spacing: 0.5px;
+    color: rgba(142, 142, 142, 1);
+    outline: none;
+}
+
+.invalid-input {
+    background-color: #ffdddd;
+    border: 1px solid rgba(212, 13, 13, 1);
+    color: rgba(212, 13, 13, 1);
+}
+
+.valid-input {
+    background-color: #ddffe1;
+    border: 1px solid rgb(13, 212, 23);
+    color: rgb(13, 212, 23);
+}
+
+.error-message {
+    width: 100%;
+    height: 16px;
+    font-size: 10px;
+    font-weight: 400;
+    line-height: 160%;
+    letter-spacing: 0.5px;
+    text-align: start;
+    vertical-align: middle;
+    padding-top: 12px;
+    color: rgba(212, 13, 13, 1);
+}
+
+/* Second Section of The Form - Upload File Section */
+.form-section-upload-files {
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.form-section-upload-files .upload {
+    width: 100%;
+    height: 104px;
+    padding: 12px;
+    border: 1px dashed rgba(142, 142, 142, 1);
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+}
+
+.form-section-upload-files .upload input {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+}
+
+.form-section-upload-files .upload-label {
+    width: fit-content;
+    height: 24px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    position: absolute;
+    gap: 24px;
+    z-index: 20;
+}
+
+.form-section-upload-files .upload-label img {
+    height: 21px;
+}
+
+.form-section-upload-files .upload-label p {
+    height: 22px;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 160%;
+    letter-spacing: 0.5px;
+    vertical-align: middle;
+    color: rgba(142, 142, 142, 1);
+}
+
+.upload-file-notes {
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: first baseline;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.upload-file-notes .error-message {
+    padding-top: 0px;
+}
+
+.file-summary-title {
+    height: 16px;
+    font-size: 10px;
+    font-weight: 400;
+    line-height: 160%;
+    letter-spacing: 0.5px;
+    vertical-align: middle;
+    color: rgba(56, 60, 62, 1);
+}
+
+.upload-file-notes p {
+    height: 16px;
+    font-size: 10px;
+    font-weight: 400;
+    line-height: 160%;
+    letter-spacing: 0.5px;
+    vertical-align: middle;
+    color: rgba(142, 142, 142, 1);
+    overflow: hidden;
+}
+
+.summary {
+    width: 100%;
+}
+
+.item-summary {
+    width: 100%;
+    height: 16px;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.item-summary .remove-file {
+    color: rgba(212, 13, 13, 1);
+    cursor: pointer;
+}
+
+/* Third Section of The Form - Terms Sections */
+.form-modal {
+    width: 100%;
+    padding-top: 30px;
+}
+
+.form-modal button {
+    width: 100%;
+    height: 54px;
+    border: none;
+    background-color: rgba(0, 143, 23, 1);
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 160%;
+    letter-spacing: 0.5px;
+    padding-inline: 1px;
+    vertical-align: middle;
+    color: rgba(255, 255, 255, 1);
+    transition: all 0.5s ease;
+}
+
+.form-modal button:hover {
+  background-color: rgba(255, 255, 255, 1);
+  color: rgba(0, 143, 23, 1);
+  border: 2px solid rgba(0, 143, 23, 1);
+}
+
+.modal {
+    position: fixed;
+    width: 100%;
+    height: 100;
+    top: 5rem;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 800;
+    display: none;
+}
+  
+.modal-content {
+    background: white;
+    padding: 2rem;
+    max-height: 80vh;
+    width: 80%;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+  
+.modal-scroll {
+    overflow-y: auto;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 1rem;
+}
+
+.modal-scroll p strong, em {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 160%;
+    letter-spacing: 0.5px;
+    vertical-align: middle;
+    color: rgb(47, 47, 47);
+}
+
+.modal-scroll p {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 160%;
+    letter-spacing: 0.5px;
+    vertical-align: middle;
+    color: rgba(142, 142, 142, 1);
+}
+
+.modal-footer {
+    position: sticky;
+    bottom: 0;
+    background: white;
+    padding-top: 0.5rem;
+    border-top: 1px solid #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#closeTermsBtn {
+    font-size: 14px;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 1em 2.5em;
+    margin-top: 1rem;
+    display: inline-block;
+    cursor: pointer;
+    border-radius: 6em;
+    transition: all 0.2s;
+    border: none;
+    font-family: inherit;
+    font-weight: 500;
+    color: #fff;
+    background-color: rgba(0, 143, 23, 1);
+}
+
+#closeTermsBtn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+#closeTermsBtn:active {
+    transform: translateY(-1px);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+.accept {
+    width: fit-content;
+    height: 48px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 16px 12px 4px;
+}
+
+.accept label {
+    width: 95%;
+    height: 22px;
+    text-align: start;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 160%;
+    vertical-align: middle;
+    letter-spacing: 0.5px;
+    padding-top: 1px;
+    color: rgb(39, 39, 40);
+}
+
+.accept input {
+    height: 20px;
+    width: 20px;
+}
+
+.accept input:checked {
+    accent-color: rgba(0, 143, 23, 1);
+}
+
+/* Third Section of The Form - Submit Sections */
+.form-submit {
+    width: 100%;
+    padding-top: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.form-submit button {
+    width: 100%;
+    height: 54px;
+    border: none;
+    background-color: rgba(0, 143, 23, 1);
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 160%;
+    letter-spacing: 0.5px;
+    padding-inline: 1px;
+    vertical-align: middle;
+    color: rgba(255, 255, 255, 1);
+    transition: all 0.5s ease;
+}
+
+.form-submit button:hover {
+  background-color: rgba(255, 255, 255, 1);
+  color: rgba(0, 143, 23, 1);
+  border: 2px solid rgba(0, 143, 23, 1);
+}
+
+/* Fourth Section of The Form - Check Section */
+.form-check {
+    width: fit-content;
+    height: 48px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 16px 12px 4px;
+}
+
+.form-check label {
+    width: 95%;
+    height: 22px;
+    text-align: start;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 160%;
+    vertical-align: middle;
+    letter-spacing: 0.5px;
+    padding-top: 1px;
+    color: rgba(56, 60, 62, 1);
+}
+
+.form-check input {
+    height: 20px;
+    width: 20px;
+}
+
+.form-check input:checked {
+    accent-color: rgba(0, 143, 23, 1);
+}
+
+/* Third section in the container -> sider section */
+.side-section {
+    width: 100%;
+    grid-row: 2;
+    grid-column: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 80px;
+    padding-block: 10px;
+}
+
+/* Offices Section */
+.offices-section {
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 32px;
+}
+
+.offices-section h2 {
+    width: 100%;
+    height: fit-content;
+    text-align: start;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 160%;
+    letter-spacing: 0.5px;
+    vertical-align: middle;
+    color: rgba(56, 60, 62, 1);
+}
+
+.offices-info {
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 24px;
+}
+
+.office-card {
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.office-card p {
+    width: 100%;
+    height: fit-content;
+    text-align: start;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 160%;
+    letter-spacing: 0.5px;
+    color: rgba(56, 60, 62, 1);
+}
+
+/* For Quick Inquiries Section */
+.quick-inquiries-section {
+    width: 100%;
+    height: 134px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 32px;
+}
+
+.quick-inquiries-section h2 {
+    width: 100%;
+    height: 26px;
+    text-align: start;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 160%;
+    letter-spacing: 0.5px;
+    vertical-align: middle;
+    color: rgba(56, 60, 62, 1);
+}
+
+.quick-inquiries-info {
+    width: 73.39%;
+    height: 76px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 24px;
+}
+
+.quick-inquiries-card {
+    width: 100%;
+    height: 76px;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 8px;
+}
+
+.quick-inquiries-card img {
+    width: 23px;
+    height: 26px;
+    padding-block: 5px;
+}
+
+.quick-inquiries-card p {
+    width: 100%;
+    height: 26px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 160%;
+    letter-spacing: 0.5px;
+    vertical-align: middle;
+    color: rgba(56, 60, 62, 1);
+}
+
+/* Subscrine for Email Section */
+.subscrine-for-email-section {
+    width: 100%;
+    height: 134px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 32px;
+}
+
+.subscrine-for-email-section h2 {
+    width: 100%;
+    height: 26px;
+    text-align: start;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 160%;
+    letter-spacing: 0.5px;
+    vertical-align: middle;
+    color: rgba(56, 60, 62, 1);
+}
+
+.subscrine-for-email-card {
+    width: 100%;
+}
+
+.subscrine-for-email-card  form {
+    width: 100%;
+    height: 76px;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 24px;
+}
+
+#subscrineInput {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+#subscrineInput {
+    width: 70%;
+    height: 50px;
+}
+
+.subscrine-for-email-card button {
+    width: 20%;
+    height: 50px;
+    border: none;
+    background-color: rgba(0, 143, 23, 1);
+    vertical-align: center;
+    transition: all 0.5s ease;
+}
+
+.subscrine-for-email-card button img {
+    width: 18px;
+    height: 18px;
+}
+
+.subscrine-for-email-card button:hover {
+  background-color: rgba(255, 255, 255, 1);
+  color: rgba(0, 143, 23, 1);
+  border: 2px solid rgba(0, 143, 23, 1);
+}
+
+.subscrine-for-email-card button:hover img{
+  filter: invert(72%) sepia(51%) saturate(2878%) hue-rotate(120deg);
+}
+
+.toast {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: white;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-size: 16px;
+  z-index: 9999;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  animation: slide-up 0.5s ease;
+}
+
+.message-toast {
+   background: rgb(13, 212, 23);
+}
+
+.error-toast {
+   background: rgba(212, 13, 13, 1);
+}
+
+.toast.fade-out {
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 20px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}

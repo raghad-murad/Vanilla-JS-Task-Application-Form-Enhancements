@@ -1,0 +1,282 @@
+/* Reset default margins and paddings and set the outline none for all elements */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+}
+
+/* 
+   CSS Rules to Override Chrome's Default Autofill Styling for Input Fields
+   Chrome automatically applies a yellow background to autofilled input fields,
+   which can clash with the website's design. These rules force a custom background
+   and text color when the browser autofills the input (e.g., saved passwords, usernames).
+*/
+
+/* Target autofilled input fields in WebKit-based browsers (like Chrome and Safari) */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+    /* 
+       Use a large inset box shadow to "cover" the default yellow autofill background.
+       Here, we're using white (1000px is arbitrary but large enough to fill the input).
+       You can change 'white' to any color that matches your design (e.g., #f0f0f0).
+    */
+    -webkit-box-shadow: 0 0 0 1000px white inset !important;
+
+    /* 
+       Force the text color to black (#000). Chrome sometimes changes the text color
+       in autofilled fields to improve contrast, but this ensures consistency.
+       Change #000 to your preferred text color.
+    */
+    -webkit-text-fill-color: #000 !important;
+
+    /* 
+       Apply a long-duration transition on background-color to prevent Chrome from
+       abruptly changing the background when the page loads or autofill is applied.
+       This "trick" makes the background appear stable by delaying any potential
+       color change over 5000 seconds (effectively disabling it).
+    */
+    transition: background-color 5000s ease-in-out 0s;
+}
+
+/* 
+   Similar rules for buttons (less common, but some buttons might be autofilled
+   in specific cases, such as login forms with saved credentials).
+   We set the background to transparent to avoid unwanted styling.
+*/
+button:-webkit-autofill,
+button:-webkit-autofill:hover,
+button:-webkit-autofill:focus {
+    /* 
+       Apply a transparent inset shadow to remove any unwanted autofill background
+       on buttons. This ensures buttons remain visually consistent.
+    */
+    -webkit-box-shadow: 0 0 0 1000px transparent inset !important;
+
+    /* 
+       Ensure the button text color remains consistent (black in this case).
+       Adjust as needed for your design.
+    */
+    -webkit-text-fill-color: #000 !important;
+}
+
+/* Body general styling */
+body {
+    font-family: 'Inter', serif;
+    background-color: #ffffff;
+}
+
+/* Style a class called padding-inline-val to controlt the inline padding */
+.padding-inline-val {
+    padding-inline: 11.11%;
+}
+
+/* Generic container for pages */
+.pageContent {
+    width: 100%;
+    margin-top: 88px;
+    background-color: rgba(red, green, blue, 0);
+}
+
+/*
+    First Section, Navigation Bar Section:
+      - Navigation Bar for the larger sereens such as Laptops.
+      - Menu or Side Drawer for smaller screens such as phones.
+*/
+
+/* Case One -> Navigation Bar */
+
+/* Navigation bar container */
+.nav-bar {
+    background-color: rgba(246, 243, 243, 1);
+    width: 100%;
+    height: 88px;
+    padding-block: 28px;
+    display: flex; 
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items:center;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    z-index: 1000;
+    gap: 12.74%;
+}
+
+/* Logo section */
+.logo {
+    width: 70px;
+    height: 32px;
+}
+
+.logo h1 {
+    height: 32px;
+    width: 167px;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0.5px;
+    vertical-align: middle;
+    text-transform: uppercase;
+    color: rgba(149, 149, 149, 1);
+}
+
+/* Nav bar elements */
+.nav-bar nav ul {
+    width: fit-content;
+    height: 18px;
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 32px;
+}
+
+.nav-bar nav ul li a {
+    width: max-content;
+    height: 18px;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 18px;
+    display: inline-block;
+    overflow: hidden;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+    color: rgba(56, 60, 62, 1);
+    transition: color 0.5s ease;
+}
+
+/* Active link style */
+.nav-bar nav ul li a.active {
+    border-bottom: 2px solid rgba(0, 143, 23, 1);
+}
+
+/* Hover effect for links */
+.nav-bar nav ul li a:hover {
+    color: rgba(0, 143, 23, 1);
+}
+
+/* Case Two -> Menu or Side Drawer */
+
+/* Show overlay when drawer is open */
+.drawer-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.4);
+    z-index: 1050;
+    display: none;
+}
+
+/* When the side drawer or the menue open, the overlay will display */
+.drawer-overlay.show {
+    display: block;
+}
+
+/* Side Drawer or Menu style */
+.side-drawer {
+    position: fixed;
+    top: 0;
+    left: -80%;             
+    width: 80%;
+    height: 100%;
+    background-color: #f9f9f9;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.3);
+    z-index: 1100;
+    padding: 30px 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 20px;
+    transition: left 0.3s ease;
+}
+
+/*When the side drawer open, it will show by change the left value*/
+.side-drawer.open {
+    left: 0;
+}
+
+.drawer-header {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.close-btn {
+    font-size: 28px;
+    cursor: pointer;
+    color: #444;
+}
+
+/* Side Drawer Logo */
+.side-drawer h1 { 
+    width: 100%;
+    height: 80px;
+    padding: 10px 0px;
+    font-size: 40px;
+    font-family: Verdana, sans-serif;
+    color: rgb(149, 149, 149);
+}
+
+/* Drawer links */
+.side-drawer ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 10px 10px;
+}
+
+.side-drawer ul li {
+    height: 40px;
+    padding: 10px;
+}
+
+.side-drawer ul li a {
+    color: rgb(50, 60, 62);
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 18px;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+/* Active link style */
+.side-drawer ul li a.active {
+    border-bottom: 2px solid rgba(0, 143, 23, 1);
+}
+
+/* Hover link style */
+.side-drawer ul li a:hover {
+    color: rgba(0, 143, 23, 1);
+}
+
+/* Menue Icon */
+.menu {
+    display: none;
+    cursor: pointer;
+    z-index: 1200;
+    padding-top: 16px;
+    padding-inline-start: 40px;
+}
+
+.menu img {
+    width: 24px;
+    height: 24px;
+    transition: transform 0.2s ease;
+    cursor: pointer;
+}
+
+.menu img:active {
+    transform: scale(1.1);
+}

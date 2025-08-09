@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Get a free consultation for custom IT projects. We provide expert tech solutions in FinTech, software development, and more.">
+    <meta name="keywords" content="IT consultation, FinTech solutions, software development, contact us, tech experts">
+
+    <title>IT Consultation</title>
+
+    <meta property="og:title" content="Contact Us - Free IT Consultation">
+    <meta property="og:description"
+        content="Get expert IT solutions for your business. Book a free consultation today.">
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/loader.css">
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="css/error.css">
+    <link rel="stylesheet" href="css/product.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!--
+        Navigation Bar Section:
+          - Navigation Bar for the larger sereens such as Laptops.
+          - Menu or Side Drawer for smaller screens such as phones.
+    -->
+
+    <!-- Horizontal Navigation Bar Container Section - For Navigation on Laptops and Tablet -->
+    <section class="nav-bar padding-inline-val">
+        <!-- Logo element -->
+        <div class="logo">
+            <h1>LOGO</h1>
+        </div>
+        <!-- Nav bar elements -->
+        <nav>
+            <ul>
+                <li><a data-link href="#/company">Company</a></li>
+                <li><a data-link href="#/services">Services</a></li>
+                <li><a data-link href="#/fintech">FinTech Solutions</a></li>
+                <li><a data-link href="#/product">Products</a></li>
+                <li><a data-link href="#/portfolio">Portfolio</a></li>
+                <li><a data-link href="#/contact" class="active">Contact us</a></li>
+            </ul>
+        </nav>
+    </section>
+
+    <!-- Side Drawer for Section - For Navigation on Mobile -->
+
+    <!-- Menu Icon SVG image -->
+    <div class="menu" onclick="toggleDrawer()" hidden>
+        <img src="assets/menu-svgrepo-com.svg" alt="menu icon" />
+    </div>
+
+    <!-- Overlay -->
+    <div class="drawer-overlay" id="drawerOverlay" onclick="closeDrawer()"></div>
+
+    <!-- Side Drawer Navigation -->
+    <div class="side-drawer" id="sideDrawer">
+        <div class="drawer-header">
+            <span class="close-btn" onclick="closeDrawer()">&times;</span>
+        </div>
+        <h1>LOGO</h1>
+        <ul onclick="closeDrawer()">
+            <li><a data-link href="#/company">Company</a></li>
+            <li><a data-link href="#/services">Services</a></li>
+            <li><a data-link href="#/fintech">FinTech Solutions</a></li>
+            <li><a data-link href="#/product">Products</a></li>
+            <li><a data-link href="#/portfolio">Portfolio</a></li>
+            <li><a data-link href="#/contact" class="active">Contact us</a></li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <main id="app" class="pageContent">
+        <!-- Dynamic content will be loaded here -->
+        <div class="loader-wrapper">
+            <div class="loading-spinner">
+                <div class="circle">
+                    <div class="dot"></div>
+                    <div class="outline"></div>
+                </div>
+                <div class="circle">
+                    <div class="dot"></div>
+                    <div class="outline"></div>
+                </div>
+                <div class="circle">
+                    <div class="dot"></div>
+                    <div class="outline"></div>
+                </div>
+                <div class="circle">
+                    <div class="dot"></div>
+                    <div class="outline"></div>
+                </div>
+            </div>
+            <span class="loading-text">loading ...</span>
+        </div>
+    </main>
+
+    <!-- JavaScript Files -->
+    <script src="js/router.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/validation_form.js"></script>
+    <script src="js/product.js"></script>
+</body>
+
+</html>
